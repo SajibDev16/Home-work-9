@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* css common code start */
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --text-color: "#353535";
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+
+}
+ul, ol{
+    list-style: none;
+}
+body{
+    font-family: var(--font-family);
+}
+.btn{
+
+   font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 180%;
+color: #fff;
+  background: #fc0;
+    border-radius: 20px;
+width: 175px;
+margin-bottom: 66px;
+margin-top: 30px;
+}
+
+/* css common code start */
+/* navber start */
+#mymanu ul li a{
+    font-family: var(--font-family);
+    padding: 0 20px;
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+color: var(  --text-color);
+transition: 0.45s;
+}
+#mymanu ul li a.active,
+#mymanu ul li a:hover{
+    border-bottom: 1px solid #353535;
+}
+/* navber end */
+/* bqner syart */
+#banner{
+    padding: 40px;
+}
+#banner .bannerText h5{
+font-weight: 400;
+font-size: 24px;
+color: var(--text-color);
+}
+#banner .bannerText h2{
+font-weight: 700;
+font-size: 64px;
+color: var(--text-color);
+}
+#banner .bannerText p{
+font-weight: 400;
+font-size: 20px;
+line-height: 180%;
+color: var(--text-color);
+}
+.btn .btn-primary:hover{
+    
+
+}
+
+.btn.btn-outline{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 180%;
+color: #353535;
+background: #fff;
+background: transparent;
+border: 1px solid black;
+width: 200px;
+
+}
+#banner .floow{
+    display: inline-block;
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 22px;
+line-height: 180%;
+color: #353535;
+}
+#banner .icon{
+   
+   padding-left: 20px;
+   border-radius: 100%;
+   
+}
+/* banner section end */
+
+/* banner1 section start */
+.Card{
+    margin-bottom: 70px;
+    background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+}
+#baner1 h3{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+color: #353535;
+}
+.baner1text{
+    margin-top: 70px;
+
+}
+#baner1 p{
+    margin-top: 10px;
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 190%;
+color: #353535;
+}
+.card{
+    width: 260px;
+    margin-top: 100px;
+    margin: auto;
+box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;    
+    
+}
+.card img{
+    width: 50px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.card h4{
+font-weight: 600;
+font-size: 22px;
+line-height: 180%;
+text-align: center;
+color: #353535;
+}
+.card p{
+font-weight: 400;
+font-size: 16px;
+line-height: 190%;
+text-align: center;
+color: #7a7a7a;  
+}
+.mobile{
+    border-radius: 30px;
+margin-top: 100px;
+background: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+}
+.mobile .mobile-img img{
+    margin-top: 20px;
+}
+.mobile .mobile-text h3{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 44px;
+color: #353535;
+} 
+.mobile .mobile-text p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-height: 190%;
+color: #353535;
+}
+.mobile .mobile-text {
+    margin-top: 40px;
+
+}
